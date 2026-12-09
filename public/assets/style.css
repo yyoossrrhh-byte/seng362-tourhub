@@ -81,14 +81,14 @@ th { background: #eef3f8; }
 .actions { white-space: nowrap; }
 .actions form { display: inline; }
 .link.danger {
-    background: none; border: none; color: #d06a6a;
+    background: none; border: none; color: #b00020;
     padding: 0; margin: 0 0 0 8px; font-size: 14px;
     text-decoration: underline; cursor: pointer;
 }
 
 .footer {
     text-align: center;
-    color: #cfcfcf;
+    color: #595959;
     font-size: 13px;
     padding: 18px;
 }

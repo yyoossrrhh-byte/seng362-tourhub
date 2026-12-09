@@ -6,6 +6,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TourHub - browse local tours, book a date, and manage your bookings online.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%2314507a'/><path d='M8 2a4 4 0 0 1 4 4c0 3-4 8-4 8S4 9 4 6a4 4 0 0 1 4-4zm0 5.5A1.5 1.5 0 1 0 8 4.5a1.5 1.5 0 0 0 0 3z' fill='white'/></svg>">
     <title><?= e($title ?? 'TourHub') ?></title>
     <link rel="stylesheet" href="assets/style.css">
 </head>
